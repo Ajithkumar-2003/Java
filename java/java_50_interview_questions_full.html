@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java 50 Interview Questions for Freshers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f0f8ff; }
+    h1 { color: #1a237e; }
+  </style>
+</head>
+<body>
+  <div class="container py-5">
+    <h1 class="text-center mb-4">Java 50 Interview Questions for Freshers</h1>
+    <div class="accordion" id="qaAccordion">
+
+      <!-- Q1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading1">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+            Q1. What is Java?
+          </button>
+        </h2>
+        <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Java is a high-level, object-oriented programming language designed to be platform-independent.</div>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+            Q2. What are the main features of Java?
+          </button>
+        </h2>
+        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Java is simple, object-oriented, platform-independent, secure, robust, multithreaded, high-performance, and distributed.</div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+            Q3. What is JVM, JRE, and JDK?
+          </button>
+        </h2>
+        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">JVM executes bytecode, JRE = JVM + libraries, JDK = JRE + development tools for building Java applications.</div>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+            Q4. Is Java platform-independent?
+          </button>
+        </h2>
+        <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Yes. Java code compiles to bytecode which runs on any machine with JVM installed.</div>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+            Q5. What are OOP principles in Java?
+          </button>
+        </h2>
+        <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Encapsulation, Inheritance, Polymorphism, and Abstraction.</div>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading6">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+            Q6. Difference between abstraction and encapsulation?
+          </button>
+        </h2>
+        <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Abstraction hides implementation; Encapsulation hides data inside a class with controlled access.</div>
+        </div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading7">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+            Q7. Difference between '==' and equals()?
+          </button>
+        </h2>
+        <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">'==' compares object references; equals() compares object content.</div>
+        </div>
+      </div>
+
+      <!-- Q8 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading8">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+            Q8. Difference between checked and unchecked exceptions?
+          </button>
+        </h2>
+        <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Checked exceptions are checked at compile-time; unchecked exceptions occur at runtime.</div>
+        </div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading9">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+            Q9. What is an interface in Java?
+          </button>
+        </h2>
+        <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">An interface defines abstract methods that a class must implement. Java 8+ allows default and static methods.</div>
+        </div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading10">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+            Q10. Difference between abstract class and interface?
+          </button>
+        </h2>
+        <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Abstract class can have concrete and abstract methods; interface (before Java 8) is fully abstract.</div>
+        </div>
+      </div>
+
+      <!-- Q11 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading11">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
+            Q11. Difference between String, StringBuilder, StringBuffer?
+          </button>
+        </h2>
+        <div id="collapse11" class="accordion-collapse collapse" aria-labelledby="heading11" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">String is immutable; StringBuilder is mutable and not thread-safe; StringBuffer is mutable and thread-safe.</div>
+        </div>
+      </div>
+
+      <!-- Q12 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading12">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse12" aria-expanded="false" aria-controls="collapse12">
+            Q12. What is a constructor?
+          </button>
+        </h2>
+        <div id="collapse12" class="accordion-collapse collapse" aria-labelledby="heading12" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">A constructor initializes a newly created object.</div>
+        </div>
+      </div>
+
+      <!-- Q13 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading13">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse13" aria-expanded="false" aria-controls="collapse13">
+            Q13. Difference between default and parameterized constructor?
+          </button>
+        </h2>
+        <div id="collapse13" class="accordion-collapse collapse" aria-labelledby="heading13" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Default constructor has no parameters; parameterized constructor has parameters to initialize object fields.</div>
+        </div>
+      </div>
+
+      <!-- Q14 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading14">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse14" aria-expanded="false" aria-controls="collapse14">
+            Q14. What is method overloading?
+          </button>
+        </h2>
+        <div id="collapse14" class="accordion-collapse collapse" aria-labelledby="heading14" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Multiple methods in the same class with the same name but different parameters.</div>
+        </div>
+      </div>
+
+      <!-- Q15 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading15">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse15" aria-expanded="false" aria-controls="collapse15">
+            Q15. What is method overriding?
+          </button>
+        </h2>
+        <div id="collapse15" class="accordion-collapse collapse" aria-labelledby="heading15" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Redefining a parent class method in the child class with the same signature.</div>
+        </div>
+      </div>
+
+            <!-- Q16 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading16">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse16" aria-expanded="false" aria-controls="collapse16">
+            Q16. What is the difference between 'this' and 'super' keyword?
+          </button>
+        </h2>
+        <div id="collapse16" class="accordion-collapse collapse" aria-labelledby="heading16" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">'this' refers to the current class object; 'super' refers to the parent class object or its constructor.</div>
+        </div>
+      </div>
+
+      <!-- Q17 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading17">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse17" aria-expanded="false" aria-controls="collapse17">
+            Q17. What is static keyword?
+          </button>
+        </h2>
+        <div id="collapse17" class="accordion-collapse collapse" aria-labelledby="heading17" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">The static keyword is used for memory management, meaning the variable or method belongs to the class, not instances.</div>
+        </div>
+      </div>
+
+      <!-- Q18 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading18">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse18" aria-expanded="false" aria-controls="collapse18">
+            Q18. What is a final keyword?
+          </button>
+        </h2>
+        <div id="collapse18" class="accordion-collapse collapse" aria-labelledby="heading18" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">final can be used with variables (constant), methods (cannot be overridden), and classes (cannot be inherited).</div>
+        </div>
+      </div>
+
+      <!-- Q19 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading19">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse19" aria-expanded="false" aria-controls="collapse19">
+            Q19. What is a package in Java?
+          </button>
+        </h2>
+        <div id="collapse19" class="accordion-collapse collapse" aria-labelledby="heading19" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">A package is a namespace that organizes classes and interfaces to avoid naming conflicts.</div>
+        </div>
+      </div>
+
+      <!-- Q20 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading20">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse20" aria-expanded="false" aria-controls="collapse20">
+            Q20. What is the difference between ArrayList and LinkedList?
+          </button>
+        </h2>
+        <div id="collapse20" class="accordion-collapse collapse" aria-labelledby="heading20" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">ArrayList uses dynamic array; faster for random access. LinkedList uses doubly linked nodes; faster for insertion/deletion.</div>
+        </div>
+      </div>
+
+      <!-- Q21 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading21">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse21" aria-expanded="false" aria-controls="collapse21">
+            Q21. What is HashMap in Java?
+          </button>
+        </h2>
+        <div id="collapse21" class="accordion-collapse collapse" aria-labelledby="heading21" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">HashMap stores key-value pairs and allows null keys/values. It does not maintain order and is not synchronized.</div>
+        </div>
+      </div>
+
+      <!-- Q22 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading22">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse22" aria-expanded="false" aria-controls="collapse22">
+            Q22. Difference between HashMap and Hashtable?
+          </button>
+        </h2>
+        <div id="collapse22" class="accordion-collapse collapse" aria-labelledby="heading22" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">HashMap is not synchronized and allows null keys/values. Hashtable is synchronized and does not allow null keys/values.</div>
+        </div>
+      </div>
+
+      <!-- Q23 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading23">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse23" aria-expanded="false" aria-controls="collapse23">
+            Q23. What is multithreading in Java?
+          </button>
+        </h2>
+        <div id="collapse23" class="accordion-collapse collapse" aria-labelledby="heading23" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Multithreading allows multiple threads to run concurrently within a program, improving performance.</div>
+        </div>
+      </div>
+
+      <!-- Q24 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading24">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse24" aria-expanded="false" aria-controls="collapse24">
+            Q24. Difference between Runnable and Thread class?
+          </button>
+        </h2>
+        <div id="collapse24" class="accordion-collapse collapse" aria-labelledby="heading24" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Runnable is an interface implemented by a class to run a thread. Thread class can be extended to create a thread directly.</div>
+        </div>
+      </div>
+
+      <!-- Q25 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading25">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse25" aria-expanded="false" aria-controls="collapse25">
+            Q25. What is synchronized in Java?
+          </button>
+        </h2>
+        <div id="collapse25" class="accordion-collapse collapse" aria-labelledby="heading25" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">The synchronized keyword ensures that only one thread executes a block or method at a time to prevent race conditions.</div>
+        </div>
+      </div>
+
+      <!-- Q26 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading26">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse26" aria-expanded="false" aria-controls="collapse26">
+            Q26. What is the difference between wait() and sleep()?
+          </button>
+        </h2>
+        <div id="collapse26" class="accordion-collapse collapse" aria-labelledby="heading26" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">wait() releases the lock and waits for notify(), sleep() pauses the thread without releasing the lock.</div>
+        </div>
+      </div>
+
+      <!-- Q27 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading27">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse27" aria-expanded="false" aria-controls="collapse27">
+            Q27. What is Java Stream API?
+          </button>
+        </h2>
+        <div id="collapse27" class="accordion-collapse collapse" aria-labelledby="heading27" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Stream API provides a way to process collections of objects in a functional style with map, filter, reduce, etc.</div>
+        </div>
+      </div>
+
+      <!-- Q28 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading28">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse28" aria-expanded="false" aria-controls="collapse28">
+            Q28. What is lambda expression in Java?
+          </button>
+        </h2>
+        <div id="collapse28" class="accordion-collapse collapse" aria-labelledby="heading28" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Lambda expressions allow us to write anonymous methods for functional interfaces concisely.</div>
+        </div>
+      </div>
+
+      <!-- Q29 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading29">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse29" aria-expanded="false" aria-controls="collapse29">
+            Q29. What is Optional class in Java?
+          </button>
+        </h2>
+        <div id="collapse29" class="accordion-collapse collapse" aria-labelledby="heading29" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Optional is a container object which may or may not contain a non-null value to avoid null pointer exceptions.</div>
+        </div>
+      </div>
+
+      <!-- Q30 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading30">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse30" aria-expanded="false" aria-controls="collapse30">
+            Q30. Difference between List, Set, and Map?
+          </button>
+        </h2>
+        <div id="collapse30" class="accordion-collapse collapse" aria-labelledby="heading30" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">List is ordered and allows duplicates. Set is unordered and does not allow duplicates. Map stores key-value pairs.</div>
+        </div>
+      </div>
+
+            <!-- Q31 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading31">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse31" aria-expanded="false" aria-controls="collapse31">
+            Q31. What is the difference between == and equals() in Java?
+          </button>
+        </h2>
+        <div id="collapse31" class="accordion-collapse collapse" aria-labelledby="heading31" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">== compares object references (memory), equals() compares actual content of objects.</div>
+        </div>
+      </div>
+
+      <!-- Q32 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading32">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse32" aria-expanded="false" aria-controls="collapse32">
+            Q32. What is the difference between abstract class and interface?
+          </button>
+        </h2>
+        <div id="collapse32" class="accordion-collapse collapse" aria-labelledby="heading32" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Abstract class can have methods with body and state (fields), interface cannot have instance variables (Java 8+ can have default methods).</div>
+        </div>
+      </div>
+
+      <!-- Q33 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading33">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse33" aria-expanded="false" aria-controls="collapse33">
+            Q33. What is garbage collection in Java?
+          </button>
+        </h2>
+        <div id="collapse33" class="accordion-collapse collapse" aria-labelledby="heading33" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Garbage collection automatically frees memory by destroying objects that are no longer referenced.</div>
+        </div>
+      </div>
+
+      <!-- Q34 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading34">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse34" aria-expanded="false" aria-controls="collapse34">
+            Q34. What is the difference between checked and unchecked exceptions?
+          </button>
+        </h2>
+        <div id="collapse34" class="accordion-collapse collapse" aria-labelledby="heading34" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Checked exceptions are checked at compile-time, e.g., IOException. Unchecked exceptions occur at runtime, e.g., NullPointerException.</div>
+        </div>
+      </div>
+
+      <!-- Q35 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading35">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse35" aria-expanded="false" aria-controls="collapse35">
+            Q35. What is the difference between String, StringBuilder, and StringBuffer?
+          </button>
+        </h2>
+        <div id="collapse35" class="accordion-collapse collapse" aria-labelledby="heading35" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">String is immutable, StringBuilder is mutable (not thread-safe), StringBuffer is mutable and thread-safe.</div>
+        </div>
+      </div>
+
+      <!-- Q36 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading36">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse36" aria-expanded="false" aria-controls="collapse36">
+            Q36. What is the difference between final, finally, and finalize?
+          </button>
+        </h2>
+        <div id="collapse36" class="accordion-collapse collapse" aria-labelledby="heading36" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">final: constant or cannot be overridden; finally: block executed after try/catch; finalize(): called by GC before object destruction.</div>
+        </div>
+      </div>
+
+      <!-- Q37 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading37">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse37" aria-expanded="false" aria-controls="collapse37">
+            Q37. What is the difference between deep copy and shallow copy?
+          </button>
+        </h2>
+        <div id="collapse37" class="accordion-collapse collapse" aria-labelledby="heading37" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Shallow copy copies object references only, deep copy duplicates the object and all objects it references.</div>
+        </div>
+      </div>
+
+      <!-- Q38 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading38">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse38" aria-expanded="false" aria-controls="collapse38">
+            Q38. What is the difference between Comparable and Comparator?
+          </button>
+        </h2>
+        <div id="collapse38" class="accordion-collapse collapse" aria-labelledby="heading38" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Comparable defines natural ordering using compareTo(); Comparator defines custom ordering using compare().</div>
+        </div>
+      </div>
+
+      <!-- Q39 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading39">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse39" aria-expanded="false" aria-controls="collapse39">
+            Q39. What is the difference between Stack and Queue?
+          </button>
+        </h2>
+        <div id="collapse39" class="accordion-collapse collapse" aria-labelledby="heading39" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Stack is LIFO (last-in-first-out), Queue is FIFO (first-in-first-out).</div>
+        </div>
+      </div>
+
+      <!-- Q40 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading40">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse40" aria-expanded="false" aria-controls="collapse40">
+            Q40. What is the difference between sleep() and yield() methods?
+          </button>
+        </h2>
+        <div id="collapse40" class="accordion-collapse collapse" aria-labelledby="heading40" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">sleep(): pauses thread for specified time; yield(): temporarily pauses thread to allow others to execute (no guaranteed time).</div>
+        </div>
+      </div>
+
+      <!-- Q41 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading41">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse41" aria-expanded="false" aria-controls="collapse41">
+            Q41. What is the difference between weak, soft, and strong references?
+          </button>
+        </h2>
+        <div id="collapse41" class="accordion-collapse collapse" aria-labelledby="heading41" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Strong reference: normal reference, GC does not collect; Soft: GC collects only when low memory; Weak: GC collects eagerly.</div>
+        </div>
+      </div>
+
+      <!-- Q42 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading42">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse42" aria-expanded="false" aria-controls="collapse42">
+            Q42. What is the difference between Callable and Runnable?
+          </button>
+        </h2>
+        <div id="collapse42" class="accordion-collapse collapse" aria-labelledby="heading42" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Runnable cannot return a result or throw checked exceptions; Callable can return a result and throw checked exceptions.</div>
+        </div>
+      </div>
+
+      <!-- Q43 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading43">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse43" aria-expanded="false" aria-controls="collapse43">
+            Q43. What is the difference between Enumeration and Iterator?
+          </button>
+        </h2>
+        <div id="collapse43" class="accordion-collapse collapse" aria-labelledby="heading43" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Enumeration can only read elements (hasMoreElements, nextElement), Iterator can remove elements as well (hasNext, next, remove).</div>
+        </div>
+      </div>
+
+      <!-- Q44 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading44">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse44" aria-expanded="false" aria-controls="collapse44">
+            Q44. What is the difference between JDK, JRE, and JVM?
+          </button>
+        </h2>
+        <div id="collapse44" class="accordion-collapse collapse" aria-labelledby="heading44" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">JVM: Java Virtual Machine runs bytecode; JRE: JVM + libraries to run Java; JDK: JRE + compiler & tools for development.</div>
+        </div>
+      </div>
+
+      <!-- Q45 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading45">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse45" aria-expanded="false" aria-controls="collapse45">
+            Q45. What is the difference between StringTokenizer and split()?
+          </button>
+        </h2>
+        <div id="collapse45" class="accordion-collapse collapse" aria-labelledby="heading45" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">StringTokenizer is legacy and allows tokenizing string; split() splits string using regex and returns an array.</div>
+        </div>
+      </div>
+
+      <!-- Q46 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading46">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse46" aria-expanded="false" aria-controls="collapse46">
+            Q46. What is the difference between transient, volatile, and static variables?
+          </button>
+        </h2>
+        <div id="collapse46" class="accordion-collapse collapse" aria-labelledby="heading46" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">transient: not serialized; volatile: always read latest value from memory; static: belongs to class, not instance.</div>
+        </div>
+      </div>
+
+      <!-- Q47 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading47">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse47" aria-expanded="false" aria-controls="collapse47">
+            Q47. What is the difference between assert and exception?
+          </button>
+        </h2>
+        <div id="collapse47" class="accordion-collapse collapse" aria-labelledby="heading47" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">assert is used for debugging to validate assumptions; exception is used to handle runtime errors.</div>
+        </div>
+      </div>
+
+      <!-- Q48 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading48">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse48" aria-expanded="false" aria-controls="collapse48">
+            Q48. What is the difference between ClassNotFoundException and NoClassDefFoundError?
+          </button>
+        </h2>
+        <div id="collapse48" class="accordion-collapse collapse" aria-labelledby="heading48" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">ClassNotFoundException occurs at runtime if class is not found; NoClassDefFoundError occurs if class was present at compile-time but missing at runtime.</div>
+        </div>
+      </div>
+
+      <!-- Q49 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading49">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse49" aria-expanded="false" aria-controls="collapse49">
+            Q49. What is the difference between Comparable and Comparator?
+          </button>
+        </h2>
+        <div id="collapse49" class="accordion-collapse collapse" aria-labelledby="heading49" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Comparable is used for natural ordering (compareTo), Comparator is used for custom ordering (compare).</div>
+        </div>
+      </div>
+
+      <!-- Q50 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="heading50">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse50" aria-expanded="false" aria-controls="collapse50">
+            Q50. What are Java Annotations?
+          </button>
+        </h2>
+        <div id="collapse50" class="accordion-collapse collapse" aria-labelledby="heading50" data-bs-parent="#qaAccordion">
+          <div class="accordion-body">Annotations provide metadata about the code to compiler or runtime, e.g., @Override, @Deprecated, @SuppressWarnings.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
